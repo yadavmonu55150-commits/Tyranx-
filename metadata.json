@@ -1,0 +1,6 @@
+{
+  "name": "TYRANX — PRIME TYRANX AI Assistant",
+  "description": "Multi-personality Hindi, English, and Hinglish voice assistant featuring the official PRIME TYRANX brand, 700-point Fibonacci Orb, real-time Gemini AI streaming, web search grounding, and guided screen troubleshooting.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
